@@ -32,7 +32,7 @@
 ### 操作系统
 - 🐧 **Linux**
 - 🪟 **Windows**
-- 💻 **MacOS**也是本人最喜欢的操作系统
+- 💻 **MacOS** 也是本人最喜欢的系统
 ### 集成开发环境 (IDE)
 - 💻 **VSCode**
 - 🧠 **IntelliJ IDEA**
