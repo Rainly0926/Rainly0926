@@ -5,7 +5,13 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rainly" alt="rainly" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+- 🔭 我目前正在开发**Liguid Glass**
+
+- 🌱 我目前正在学习**React**
+
+- 👨‍💻 我的所有项目都可以在[github.com](github.com)上找到
+
+- 💬 问我关于 **vue3 html5 css3** 的问题
 
 <h3 align="left">联系我：</h3>
 <p align="left">
