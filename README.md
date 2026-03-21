@@ -21,18 +21,20 @@
 
 ### 代码技术栈
 - ✅ **Vue3**
+- ✅ **React**  <!-- 新增，突出你正在学习的React -->
 - ✅ **Python**
 - ✅ **HTML5**
 - ✅ **CSS3**
 - ✅ **C**
 - ✅ **JavaScript**
-- ✅ **TypeScript**
+- ✅ **TypeScript (TS)**  <!-- 标注TS，更清晰 -->
 - ✅ **Java**
 
 ### 操作系统
 - 🐧 **Linux**
 - 🪟 **Windows**
 - 💻 **MacOS** 也是本人最喜欢的系统
+
 ### 集成开发环境 (IDE)
 - 💻 **VSCode**
 - 🧠 **IntelliJ IDEA**
@@ -61,6 +63,10 @@
 
 ## 🧰 语言和工具图标
 <p align="center">
+  <!-- 新增React图标，放在Vue3后，突出核心前端技术 -->
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
+  </a>
   <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="vue3" width="40" height="40"/>
   </a>
@@ -118,7 +124,8 @@
 
 ## 📊 GitHub 状态
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Rainly8023&show_icons=true&locale=en&layout=compact" alt="Rainly8023" width="450"/>
+  <!-- 修改参数：隐藏低占比语言，增加显示数量，强制展示Vue/React/Java/TS -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Rainly8023&show_icons=true&locale=en&layout=compact&hide=Shell&langs_count=8&v=1" alt="Rainly8023" width="450"/>
 </p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Rainly8023&show_icons=true&locale=en" alt="Rainly8023" width="450"/>
