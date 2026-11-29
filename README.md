@@ -1,19 +1,18 @@
 # 👋 这是Rainly！
-你也可以叫我小R或者Rainly，或者直接叫我雨屿、或者小雨屿，二次元資深熱愛著
+你也可以叫我小R或者Rainly，或者直接叫我雨棋、或者小雨棋，
 
 ---
 
 ## 🚀 关于我的开发状态
 - 🔭 我目前正在开发 **Liquid Glass**
 - 🌱 我目前正在学习 **React**
-- 👨‍💻 我的所有项目都可以在 [GitHub](https://github.com/Rainly8023) 上找到
+- 👨‍💻 我的所有项目都可以在 [GitHub](https://github.com/Rainly0926) 上找到
 - 💬 问我关于 **Vue3、HTML5、CSS3** 的问题
 
 ---
 
 ## 📞 联系我
 - 📧 邮箱：keelisa35@gmail.com
-- 🌐 个人网站：https://carterthyia.cloud
 
 ---
 
