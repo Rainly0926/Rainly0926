@@ -1,11 +1,12 @@
 # 👋 Hi, I'm Rainly
 
-**Java Backend & AI Full-Stack Developer** · Open Source Contributor  
-你也可以叫我 **Rainly** / **小雨棋**，专注工程落地、后端架构与清爽通透的交互体验。
+**07 年 Java 后端 & AI 全栈开发者** · Open Source Contributor (`Apache Dubbo` / `MyBatis-Plus` / `AddaxAI`)  
+你也可以叫我 **Rainly** / **小雨棋** —— 热衷于啃底层源码、提交高价值开源修复，打造工程扎实且视觉通透的产品。
 
-- 🔭 方向：Java 后端（Spring Boot / MyBatis-Plus / Redis）· Python FastAPI + AI 应用 · 现代 Web 全栈
-- 💻 正在深耕：开源社区贡献、数据结构与底层源码实战
-- 📧 联系邮箱：[keelisa35@gmail.com](mailto:keelisa35@gmail.com)
+- 🔭 **技术方向**：Java 后端（Spring Boot / MyBatis-Plus / Dubbo / Redis）· Python FastAPI + AI 应用 · 现代 Web 全栈
+- ⚡ **当前重心**：持续贡献顶级开源社区、数据结构与底层源码实战、AI 工程化落地
+- 🌐 **个人网站**：[carterthyia.cloud](https://carterthyia.cloud)
+- 📧 **联系邮箱**：[keelisa35@gmail.com](mailto:keelisa35@gmail.com)
 
 ---
 
@@ -13,9 +14,12 @@
 
 | 项目 | 状态 | 贡献内容 |
 | :--- | :---: | :--- |
+| **[apache/dubbo](https://github.com/apache/dubbo)** | ![Merged](https://img.shields.io/badge/PR_%2316669-Merged-8957e5?style=flat-square) | 为 `error-code-inspecting` CI 任务全量补充 `timeout-minutes: 30`，防止检查进程挂死阻塞构建（[#16661](https://github.com/apache/dubbo/issues/16661)） |
 | **[baomidou/mybatis-plus](https://github.com/baomidou/mybatis-plus)** | ![Merged](https://img.shields.io/badge/PR_%237353-Merged-8957e5?style=flat-square) | 修复 `TableNameParser` 解析多表 FROM 别名及空 SQL 边界问题 |
-| **[PetervanLunteren/AddaxAI](https://github.com/PetervanLunteren/AddaxAI)** | ![Merged](https://img.shields.io/badge/PR_%23143-Merged-8957e5?style=flat-square) | 修复 Camtrap DP `deploymentEnd` 日期边界计算（另提交 [#146](https://github.com/PetervanLunteren/AddaxAI/pull/146) 路径遍历安全校验） |
-| **[exmergo/dex](https://github.com/exmergo/dex)** | ![Open](https://img.shields.io/badge/PR_%231677_%2F_%231706-Open-238636?style=flat-square) | SQL 方言转义处理优化与模型识别诊断信息完善 |
+| **[PetervanLunteren/AddaxAI](https://github.com/PetervanLunteren/AddaxAI)** | ![Merged](https://img.shields.io/badge/PR_%23143-Merged-8957e5?style=flat-square) | 修复 Camtrap DP `deploymentEnd` 日期边界计算（另提交 [#146](https://github.com/PetervanLunteren/AddaxAI/pull/146) 路径遍历安全防护） |
+| **[apache/dubbo-test-tools](https://github.com/apache/dubbo-test-tools)** | ![Open](https://img.shields.io/badge/PR_%2313-Open-238636?style=flat-square) | 修复异常退出时非守护线程池未关闭导致 JVM 挂死问题（[#11](https://github.com/apache/dubbo-test-tools/issues/11)） |
+| **[chinabugotech/hutool](https://github.com/chinabugotech/hutool)** | ![Open](https://img.shields.io/badge/PR_%234421-Open-238636?style=flat-square) | 修复 `NumericEntityUnescaper` 代理区非法码点校验死代码缺陷 |
+| **[exmergo/dex](https://github.com/exmergo/dex)** | ![Open](https://img.shields.io/badge/PR_%231677_%2F_%231706-Open-238636?style=flat-square) | SQL 方言转义处理优化与模型识别诊断信息完善（CI 全绿待合并） |
 
 ---
 
@@ -30,7 +34,7 @@
 
 ## 🛠️ 技术栈 (Tech Stack)
 
-- **后端与 AI**：Java · Spring Boot · MyBatis-Plus · Python · FastAPI · C · MySQL · Redis · Nginx · Docker
+- **后端与 AI**：Java · Spring Boot · MyBatis-Plus · Apache Dubbo · Python · FastAPI · C · MySQL · Redis · Nginx · Docker
 - **前端开发**：Vue 3 · React · Next.js · TypeScript · Tailwind CSS · GSAP
 - **常用环境**：macOS · Linux · Git · IntelliJ IDEA · PyCharm · VS Code
 
@@ -65,5 +69,5 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rainly0926&layout=compact&theme=transparent&title_color=38bdf8&border_color=38bdf844&langs_count=8&hide=Shell" alt="Rainly0926 Top Languages" height="165"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rainly0926&theme=transparent&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&border=38bdf844" alt="Rainly0926 Streak Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rainly0926&theme=transparent&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&border_color=38bdf844" alt="Rainly0926 Streak Stats" height="165"/>
 </p>
