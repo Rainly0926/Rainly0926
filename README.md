@@ -5,7 +5,6 @@
 
 - 🔭 **技术方向**：Java 后端（Spring Boot / Apache Dubbo / MyBatis-Plus / Redis）· Python FastAPI + AI 应用 · 现代 Web 全栈
 - ⚡ **当前重心**：持续贡献顶级开源社区、数据结构与底层源码实战、AI 工程化落地
-- 🌐 **个人网站**：[carterthyia.cloud](https://carterthyia.cloud)
 - 📧 **联系邮箱**：[rainly0926@gmail.com](mailto:rainly0926@gmail.com)
 
 ---
